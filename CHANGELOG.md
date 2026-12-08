@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of AirTouch (with its trademark notice)
@@ -36,6 +38,7 @@ the notes of the version's GitHub Release.
   sent again by the reads that contradict them (3 times at most).
 - Other commands behind the "Allow the commands" option, off by default.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-airtouch5/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-airtouch5/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-airtouch5/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-airtouch5/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-airtouch5/releases/tag/v0.1.1
