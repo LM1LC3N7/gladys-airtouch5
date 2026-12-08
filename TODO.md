@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; only a general copyright clause in https://www.airtouch.net.au/website-terms-conditions/ and https://www.polyaire.com.au/polyaire-website-terms-conditions (no logo clause); logo from https://www.airtouch.net.au/wp-content/uploads/2022/12/airtouch-logo.webp (site header, converted to PNG)
 - Version 0.1.0 set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag: the first patch release gives 0.1.1.
   The manifest test checks the form and the agreement, never a fixed value.

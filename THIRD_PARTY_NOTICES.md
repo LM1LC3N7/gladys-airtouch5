@@ -28,3 +28,5 @@ unicast to the console only.
 The protocol itself is the "AirTouch 5 Communication Protocol" published by
 Polyaire. AirTouch is a trademark of Polyaire Pty Ltd; this integration is not
 affiliated with Polyaire.
+
+AirTouch and its logo are trademarks of Polyaire Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Polyaire Pty Ltd.

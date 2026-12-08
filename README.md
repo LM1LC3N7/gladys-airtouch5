@@ -35,3 +35,5 @@ Gladys and a fake console on a real local socket, `test/helpers/`). See
 ## License
 
 Apache License 2.0, see [LICENSE](LICENSE).
+
+AirTouch and its logo are trademarks of Polyaire Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Polyaire Pty Ltd.

@@ -128,3 +128,5 @@ result.
 
 A failed read is tried again after 30 s, 1, 2, then 5 min, never sooner than
 the interval.
+
+AirTouch and its logo are trademarks of Polyaire Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Polyaire Pty Ltd.

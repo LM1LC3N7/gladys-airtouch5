@@ -138,3 +138,5 @@ résultat.
 
 Une lecture qui échoue est refaite après 30 s, 1, 2 puis 5 min, jamais plus tôt
 que l'intervalle.
+
+AirTouch et son logo sont des marques de Polyaire Pty Ltd. Cette intégration est non officielle, sans lien avec Polyaire Pty Ltd ni approuvée par Polyaire Pty Ltd.
